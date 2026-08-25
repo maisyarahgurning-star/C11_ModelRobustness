@@ -1,0 +1,10 @@
+Domain,Analysis,KeyResult,Interpretation
+Feature dependence,Leave-one-gene-out CV,Largest internal ROC-AUC drop after removing BCL2: -0.019,Model is generally redundant but shows meaningful dependence on BCL2.
+External feature dependence,METABRIC leave-one-gene-out,Largest external ROC-AUC drop after removing BCL2: -0.070,BCL2 contributes most strongly to cross-cohort discrimination.
+Coefficient stability,1000-bootstrap coefficient stability,GPX4 sign stability=0.965; NAMPT=0.801,GPX4 direction is relatively stable; NAMPT direction is moderately stable.
+Data split robustness,50 nested random train/test splits,ROC-AUC mean=0.894 SD=0.042,Model discrimination is not dependent on the original random split.
+Internal preprocessing robustness,Scaler sensitivity,ROC-AUC range=0.894-0.894,Internal discrimination is insensitive to scaler choice.
+Hyperparameter robustness,L2 regularization sensitivity,ROC-AUC range=0.893-0.901,Performance is stable across a wide range of regularization strengths.
+Class-imbalance robustness,Class-weight sensitivity,ROC-AUC range=0.894-0.895,Class weighting changes probability scale and threshold more than ranking performance.
+Multicollinearity,VIF diagnostics,Maximum VIF=1.932,No evidence of problematic multicollinearity among the 11 genes.
+Cross-platform robustness,Normalization sensitivity,External ROC-AUC range=0.895-0.908,External discrimination is robust to reasonable cohort-level normalization choices.
